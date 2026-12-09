@@ -1,0 +1,13 @@
+{
+"appName": "ClaudLauncher",
+"version": "1.0",
+"versionCode": 1,
+"downloadUrl": "",
+"sha256": "",
+"changelog": [
+"ClaudLauncher ilk sürüm",
+"Apple TV tarzı arayüz",
+"Android TV kumanda desteği"
+],
+"mandatory": false
+}
